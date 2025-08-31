@@ -1,0 +1,53 @@
+Build a professional, visually attractive web application that demonstrates real estate automation for agencies. The app should showcase features that solve real-world problems agents face, like capturing leads, automating follow-ups, and managing client interactions efficiently. Make it demo-ready, so it looks impressive for potential clients.
+
+Features required:
+
+Lead Capture Form:
+
+Fields: Name, Email, Phone, Property Type (Rent/Buy), Budget, Location.
+
+Form should validate inputs (e.g., proper email, phone format).
+
+Save all leads in a database (MongoDB or PostgreSQL).
+
+Automated Response:
+
+Upon submission, send a styled confirmation email to the lead.
+
+Include sample property listings or a short thank-you message.
+
+Agent Dashboard:
+
+Secure login for agents.
+
+View all leads in a table with columns: Name, Contact Info, Property Type, Budget, Location, Status.
+
+Ability to update lead status: New, Contacted, Scheduled Viewing, Closed.
+
+Dashboard should be visually appealing, with modern design and colors suitable for professional real estate businesses.
+
+Notifications:
+
+Send an email notification to the agent whenever a new lead is submitted.
+
+Optional (but impressive):
+
+Basic AI-driven property suggestions: match leads to sample properties based on budget and type.
+
+Google Calendar integration: schedule viewings directly from the dashboard.
+
+Frontend: React with a clean, professional UI. Include responsive design for desktop and mobile. Use cards, tables, and buttons with attractive styling.
+Backend: Node.js + Express (or Python FastAPI) with proper API endpoints for leads and dashboard.
+Database: MongoDB or PostgreSQL.
+Email/Notifications: Use SendGrid (or similar) for emails.
+Extra: Include some placeholder sample properties and images to make the demo visually engaging.
+
+Make the app demo-ready, polished, and functional so that it can be shown to potential real estate clients to showcase automation capabilities."
+
+💡 Tips to make it even more impressive:
+
+Include sample property images and dummy data for leads so it looks “real.”
+
+Use modern UI libraries like Material-UI or Tailwind for React.
+
+Make the dashboard colorful but professional, highlighting key data.
